@@ -1,0 +1,28 @@
+Software Engineering & Electronics
+
+Time to Read: 2 min
+
+There are always questions about embedded development projects that we are asked, here you will find answers. Contact me if you have other questions and I will answer them here.
+
+=== On the Development of Electronics and Embedded Software ===
+
+**What is the Difference between Safety and Functional Safety?**
+General safety is about protecting people (operators and bystanders) from harm caused by products, machines and equipment. This can involve explosion protection, protection from high voltages, fire protection, etc.
+
+Functional safety is a further subcategory of safety where the damage does not come from the "side effects" of the product as above, but from its faulty function, hence functional safety. For example, it ensures that a vehicle does not simply drive off, that a display shows the real value of a vehicle’s speed or an airplane’s tank content, or that an emergency stop button really switches off the machine.
+
+**Why do I Not get Solutions from Notified Bodies?**
+When you first start dealing with notified bodies, some developers wonder why they only tell you that something is not good, but do not tell you how to do it better. Is this malice? Do they just not know?
+
+The reason is that notified bodies act as independent third parties to assess the solution. If they were to propose solutions themselves, they would compromise their independence—since they would have to evaluate their own recommendations.
+
+This is why involving a specialized consultancy like us in functional safety projects can help. While we cannot replace the notified body in terms of legal independence, we can assess your solution and provide improvement suggestions simultaneously.
+
+=== Additional Resources ===
+- What does embedded mean?
+- What is the difference between IT and embedded?
+
+Author: Andreas Stucki
+Dipl. Ingenieur ETHZ, co-founder and managing director of Solcept AG. He is committed to clean technical results, meaningful processes, and leadership as empowerment and development. Previously a high-frequency engineer, project manager, and technical salesman. Hobbies include biking, paragliding, and karate since age 52. “The journey is the reward.”
+
+Solcept AG | Stationsstr. 69a | CH-8623 Wetzikon ZH | Switzerland | © 2025

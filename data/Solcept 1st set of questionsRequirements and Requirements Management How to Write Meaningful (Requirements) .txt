@@ -1,0 +1,156 @@
+Software Engineering & Electronics  
+Time to Read: 10 min  
+
+Requirements are the basis of every development, but documenting them is often considered unnecessary or too tedious.  
+This leads to implicit requirements or unclear goals: everyone makes assumptions about what the user wants: “I know what needs to be developed.”  
+Poor or missing requirements are the most common cause of problems in projects and increase risk significantly.  
+Therefore, functional safety standards require engineers to formulate requirements in detail. Solcept also recommends this for standard projects.
+
+How can requirements be created and used in a meaningful way (requirements management)?  
+What communication is needed regarding requirements?  
+What are the requirements for requirements?  
+We attempt to answer these questions here.
+
+---
+
+### How to Write Meaningful Requirements? How to Best Divide the Work?
+The interface between product management and development is best managed using the requirements specification - system specification (“Lastenheft - Pflichtenheft”) approach.  
+When outsourcing development, product responsibility usually lies with the customer, who draws up a requirements specification (“Lastenheft”) as the basis for the development cooperation.  
+The development service provider derives a system specification (“Pflichtenheft”) from the requirements (“Lastenheft”), which is binding for the product implementation.  
+Even for large companies with internal product management and their own development department, it makes perfect sense to use the requirements specification - system specification (“Lastenheft - Pflichtenheft”) approach.
+
+Product managers gather market requirements (e.g., applicable standards) via their interface with sales and position their product in the market.  
+They draw up a product release plan by grouping and prioritizing requirements (see also the SMART attribute “Relevant”).  
+To do this, they use, for example, the MoSCoW scheme (Must-have, Should-have, Could-have, and Won’t-have) or even more sophisticated tools such as the Requirements Prioritization Matrix.
+
+To define a product release, product managers need information from the development department, e.g., on the feasibility of requirements or the development effort involved.  
+In discussions between product management and the development department, the priority of requirements should also be clarified with regard to the creation of the requirements specification (“Lastenheft”).
+
+Prioritizing requirements and defining a final product release is an iterative process.  
+It is important for development that there are no more “nice-to-have” requirements in the system specification (“Pflichtenheft”), because every requirement takes time to implement and verify (see also the SMART attribute “Time-Bound”), increases complexity, and costs money.  
+Clear requirement priorities also reduce the risk of a late market launch.
+
+---
+
+### SMART Requirements: What Does That Mean Exactly?
+Everyone has heard that requirements should be SMART (Specific, Measurable, Achievable, Relevant, and Time-bound).  
+But what do these attributes mean?
+
+**Specific:**  
+Avoid vague terms like “greater,” “better,” or “faster.” Always provide measurable details (values, units, interfaces). Divide requirements into functional and non-functional.
+
+**Measurable:**  
+If a requirement is not measurable, it cannot be verified, and thus it cannot be ensured that it has been implemented.
+
+**Achievable:**  
+Requirements must be realistic. Those that go beyond the state of the art require large development effort.
+
+**Relevant:**  
+Requirements must add business value. In Solcept’s templates, priorities are safety, must, and nice-to-have.  
+All “nice-to-have” requirements are removed before the system specification baseline.  
+Safety requirements demand more documentation and traceability.
+
+**Time-bound:**  
+Each requirement should have an achievable timeline (often tied to market release).  
+
+---
+
+### What Is the Difference Between Functional and Non-Functional Requirements?
+Functional requirements describe **what** the product does (e.g., read, process, display sensor values).  
+Non-functional requirements specify **how** this function is performed (e.g., update rate).
+
+Functional requirements are often written in semi-formal table form, including:
+- Objective
+- Prerequisite
+- Trigger
+- Sequence of activities
+- Semi-formal logic (IF-THEN-ELSE)
+- Final state
+
+Non-functional requirements are also tabular:
+- Parameter name
+- Description
+- Value
+- Unit
+- Conditions
+
+Avoid mixing the two; reference non-functional parameters in functional ones for clarity and traceability.
+
+---
+
+### How to Approach Writing Requirements
+“The first draft of everything is shit.” – Ernest Hemingway  
+Don’t aim for perfection immediately. Start writing, then iteratively improve.
+
+Steps:
+- Sharpen thoughts by writing and diagramming  
+- Discuss ideas with colleagues  
+- Iteratively adapt to architecture  
+- Follow your organization’s format rules  
+- Review with the four-eyes principle  
+- Revise content based on feedback  
+- Delete obsolete requirements  
+
+---
+
+### What If Requirements Change?
+“Change management is requirements management for adults.” – almost Tom DeMarco  
+Change is inevitable but must be managed efficiently.
+
+Guidelines:
+- Use a tool that manages requirement status  
+- Optimize your process for change (multiple feedback loops)  
+- Provide good diff tools for comparing versions  
+- Use gates to verify requirements maturity at project phases  
+- Maintain traceability to understand dependencies  
+
+---
+
+### Who Should Write Requirements?
+“Do not move the information to the authority, move the authority to the information.” – L. David Marquet  
+Every stakeholder (developer, tester, product manager) should contribute directly.  
+Empower the person with the most information to document and review their requirements.
+
+Requirements management requires teamwork — it cannot be handled by one specialist.
+
+---
+
+### The V-Model and Its Use
+“The V-Model is the worst form of organization—except for all the others.” – almost Winston Churchill  
+
+The V-Model structures information vertically and horizontally:
+- Vertically: refine system from high-level to low-level components.
+- Horizontally: verify all requirements at each level.
+
+It ensures traceability and efficient change management.  
+A common misconception is that the V-Model represents a timeline — it doesn’t.  
+It’s a structure for consistency and traceability across development and testing.
+
+---
+
+### Communication and Requirements
+“Good communication is the bridge between confusion and clarity.” – Nat Turner  
+Ambiguities cause inefficiency. Clear requirements prevent:
+- Wrong implementations  
+- Late changes  
+- Repeated debates  
+
+Key principles:
+- Update requirements immediately after resolving ambiguities.  
+- Capture key decisions early while design flexibility is high.  
+- Use clear, unambiguous language.  
+
+---
+
+### Conclusion
+Requirements management is a structured method of communication and coordination.  
+It ensures shared understanding among all stakeholders.  
+Language and communication skills are key to writing good requirements — and Solcept AG invests in training its engineers accordingly.
+
+---
+
+**Authors:**  
+Samuel Leemann (MSc EE ETHZ, hardware-, system-, and safety specialist, co-owner of Solcept AG)  
+Luzian Hürlimann (Electrical engineer and systems engineer, safety specialist)  
+
+Solcept AG | Stationsstr. 69a | CH-8623 Wetzikon ZH | Switzerland | © 2025

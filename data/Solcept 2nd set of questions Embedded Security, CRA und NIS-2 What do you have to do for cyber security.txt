@@ -1,0 +1,117 @@
+Cyber Resilience Act (CRA) and NIS-2 Directive — Overview and Implications
+=======================================================================
+
+### Introduction
+
+The entry into force of the Cyber Resilience Act (CRA) means that almost no electronic product can be developed without taking cybersecurity into account. Many principles that previously applied only to critical infrastructures under the NIS-2 Directive now affect most electronic products.
+
+Both CRA and NIS-2 aim to strengthen cybersecurity within the European Union, ensure product safety, and protect users from vulnerabilities that can compromise systems or networks. These regulations impose significant obligations on manufacturers, developers, and service providers to integrate cybersecurity throughout a product’s life cycle.
+
+---
+
+### What Is the Cyber Resilience Act (CRA)?
+
+The CRA introduces mandatory cybersecurity requirements for all products with digital elements placed on the EU market. It complements existing frameworks like the Radio Equipment Directive (RED) and the Machinery Regulation but applies far more broadly, covering both hardware and software products.
+
+The Act ensures that connected products are designed, developed, and maintained in ways that minimize cybersecurity risks. Manufacturers must perform risk assessments, issue security updates, and ensure transparency around vulnerabilities.
+
+Key obligations include:
+
+- Incorporating cybersecurity by design and by default.
+- Conducting regular risk assessments and conformity evaluations.
+- Providing security updates for the product lifetime or for at least five years.
+- Maintaining a coordinated vulnerability disclosure policy.
+- Reporting exploited vulnerabilities within 24 hours.
+
+---
+
+### What Products Are Affected?
+
+The CRA applies to nearly all hardware and software products with digital elements that are placed on the EU market, including:
+
+- IoT devices (smart home appliances, wearables, industrial sensors).
+- Networking equipment (routers, switches, access points).
+- Operating systems and embedded software.
+- Developer tools and libraries that impact product security.
+
+Products used exclusively for national security, military, or public safety purposes are generally exempt.
+
+---
+
+### What Are the Penalties for Non-Compliance with the CRA?
+
+Penalties can be severe. Depending on the type of violation, companies can face fines of up to:
+
+- **€15 million or 2.5%** of annual global turnover for the most serious infringements (e.g., non-compliance with essential cybersecurity requirements).
+- **€10 million or 2%** of annual global turnover for failure to notify vulnerabilities or incidents.
+- **€5 million or 1%** of annual global turnover for providing incorrect, incomplete, or misleading information to authorities.
+
+---
+
+### Relationship Between CRA and NIS-2
+
+The CRA and NIS-2 are closely related and complementary. While the CRA targets **product cybersecurity**, NIS-2 focuses on **organizational and service-level cybersecurity** for entities that provide essential or important services.
+
+In essence:
+- CRA ensures that products are **secure by design**.
+- NIS-2 ensures that organizations are **secure by management and operation**.
+
+Companies subject to both regulations must align their technical and organizational measures to ensure full compliance.
+
+---
+
+### What Is the NIS-2 Directive?
+
+The NIS-2 Directive (Network and Information Systems Directive 2022/2555) expands the scope of the original NIS Directive and sets higher cybersecurity standards for organizations across the EU.
+
+NIS-2 covers a wide range of sectors including:
+
+- Energy, transport, banking, and health.
+- Digital infrastructure and managed service providers.
+- Public administration and space sectors.
+
+Key NIS-2 obligations include:
+
+- Implementing comprehensive risk management measures.
+- Reporting major incidents within 24 hours.
+- Ensuring supply chain security and resilience.
+- Conducting regular audits and staff training.
+
+---
+
+### Comparison: CRA vs. NIS-2
+
+| Aspect | Cyber Resilience Act (CRA) | NIS-2 Directive |
+|--------|----------------------------|----------------|
+| Focus | Product cybersecurity | Organizational cybersecurity |
+| Scope | All digital products in the EU market | Critical and important entities |
+| Enforcement | Market surveillance authorities | National competent authorities |
+| Notification Requirement | Vulnerabilities within 24h | Incidents within 24h |
+| Goal | Ensure products are secure by design | Ensure organizations are resilient and secure |
+
+---
+
+### Compliance Strategy for Companies
+
+To comply with both CRA and NIS-2, organizations should:
+
+1. **Perform a cybersecurity risk assessment** for all products and services.  
+2. **Integrate secure development practices** (threat modeling, code reviews, penetration testing).  
+3. **Implement vulnerability management** and disclosure processes.  
+4. **Maintain audit-ready documentation** showing conformity and testing.  
+5. **Coordinate between technical (CRA) and organizational (NIS-2) teams** for consistent security posture.
+
+---
+
+### Timeline and Transition Period
+
+The CRA was formally adopted in 2024 and will become fully enforceable in 2027 after a three-year transition. NIS-2 came into force in 2023, and Member States must transpose it into national law by October 2024.
+
+Businesses should act early to ensure compliance, as implementation may involve redesigning processes, training personnel, and updating legacy systems.
+
+---
+
+### Author
+
+**Alois Cavelti** — Dipl. Elektroingenieur FH, co-founder, deputy managing director, and software developer. Specialist in architectures and software in C, C++, and C#. Advocate for maintainable architecture, security, and clean code. Beyond engineering, Alois manages a 5,000 m² biodiversity island and enjoys bringing nature, horses, and humans into harmony.
+
